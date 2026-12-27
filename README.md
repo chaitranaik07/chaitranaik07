@@ -8,18 +8,18 @@ Computer Science student interested in software development, web applications an
 
 | Project | What it does | Explore |
 | --- | --- | --- |
-| **Budgetly** | Personal finance dashboard: transactions, budgets, reports and receipt OCR | [Code](https://github.com/chaitranaik07/Financial--OS) · [Demo](https://ai-budgetly.netlify.app/) |
-| **DailyVault** | Organizes tasks, notes, links and shared shopping lists with local persistence and optional sync | [Code](https://github.com/chaitranaik07/DailyVault) · [Demo](https://daily-vault-v2.vercel.app/) |
+| **Routify** | Personal routine, habit tracking and weekly reports with a React/TypeScript frontend and Express/SQLite backend | [Source](https://github.com/chaitranaik07/Routify) |
+| **Finance OS / Budgetly** | Personal finance dashboard, receipt OCR and rule-based insights | [Earlier prototype source](https://github.com/chaitranaik07/Financial--OS) · [Newer Budgetly demo](https://ai-budgetly.netlify.app/) |
+| **DailyVault** | Personal organization workspace for notes, tasks, saved links and shopping lists | [Legacy documentation](https://github.com/chaitranaik07/DailyVault) · [Web demo](https://daily-vault-v2.vercel.app/) |
 | **Sanchari Karnataka** | Regional destination guide and itinerary planner | [Demo](https://trip-guider-ai.netlify.app/) |
-| **Routify** | TypeScript project | [Code](https://github.com/chaitranaik07/Routify) |
-| **News App** | News application with filtering and categorization | [Code](https://github.com/chaitranaik07/News-App-using-AI) |
-| **PDF Merger** | Python-based PDF utility | [Code](https://github.com/chaitranaik07/PDF-Merger) |
+| **News Search CLI** | Python utility that retrieves headlines and article links through NewsAPI | [Source](https://github.com/chaitranaik07/News-App-using-AI) |
+| **PDF Merger** | Tested local Python utility that combines PDF documents in order | [Source](https://github.com/chaitranaik07/PDF-Merger) |
 
 ## Technical interests
 
-- Web: HTML, CSS, JavaScript, responsive interfaces
+- Web: HTML, CSS, JavaScript, TypeScript, React, responsive interfaces
 - Application development: Firebase Authentication, Firestore, IndexedDB, Capacitor
-- Backend and APIs: Node.js, Express, REST endpoints
+- Backend and APIs: Node.js, Express, REST endpoints, SQLite
 - Practical AI: OCR, rule-based recommendations, optional model API integrations
 - Fundamentals: Python, Java, SQL, Git
 
